@@ -1,0 +1,153 @@
+
+.app {
+  text-align: center;
+  min-height: 100vh;
+  padding: 20px 10px;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+header h1 {
+  font-size: 36px;
+  letter-spacing: 5px;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin: 20px auto 30px;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+}
+
+.tile {
+  width: 55px;
+  height: 55px;
+  border: 2px solid #d3d6da;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  text-transform: uppercase;
+  background: white;
+}
+
+.correct {
+  background: #6aaa64 !important;
+  border-color: #6aaa64 !important;
+  color: white;
+}
+
+.present {
+  background: #c9b458 !important;
+  border-color: #c9b458 !important;
+  color: white;
+}
+
+.absent {
+  background: #787c7e !important;
+  border-color: #787c7e !important;
+  color: white;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.key,
+.wide-key {
+  height: 50px;
+  min-width: 35px;
+  border: none;
+  border-radius: 5px;
+  background: #d3d6da;
+  color: #222;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.key {
+  padding: 0 9px;
+}
+
+.wide-key {
+  padding: 0 10px;
+  font-size: 11px;
+}
+
+.key:active,
+.wide-key:active {
+  transform: scale(0.95);
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 85%;
+  max-width: 350px;
+}
+
+.modal-content button {
+  padding: 12px 22px;
+  background: #6aaa64;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+@media (max-width: 400px) {
+  .tile {
+    width: 45px;
+    height: 45px;
+    font-size: 21px;
+  }
+
+  .key {
+    min-width: 27px;
+    padding: 0 5px;
+    font-size: 11px;
+  }
+
+  .wide-key {
+    padding: 0 5px;
+    font-size: 9px;
+  }
+
+  .keyboard-row {
+    gap: 3px;
+  }
+}
